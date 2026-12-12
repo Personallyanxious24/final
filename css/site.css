@@ -1,0 +1,24 @@
+span {
+    font-family: cursive;
+    color: rgb(92, 66, 17);
+}
+
+title
+{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 42px;
+    color:black;
+}
+
+
+.myClass{
+    font-size: 22px;
+    color: indianred;
+    font-weight: lighter;
+}
+
+#myID{
+    font-size: 21px;
+    color: rgb(82, 28, 28);
+    font-weight: bolder;
+}
